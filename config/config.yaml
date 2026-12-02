@@ -143,8 +143,8 @@ neofs:
   # An experimental bucket metadata policy setting with "strict", "optimistic" and unset values.
   metadata_policy: ""
 
-# List of allowed AccessKeyID prefixes
-# If the parameter is omitted, S3 GW will accept all AccessKeyIDs
+# List of allowed legacy AccessKeyID prefixes. Contract-based Base58
+# IDs are not filtered. If omitted, S3 GW accepts all legacy AccessKeyIDs.
 allowed_access_key_id_prefixes:
   - Ck9BHsgKcnwfCTUSFm6pxhoNS4cBqgN2NQ8zVgPjqZDX
   - 3stjWenX15YwYzczMr88gy3CQr4NYFBQ8P7keGzH5QFn
